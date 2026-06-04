@@ -1,0 +1,7 @@
+node_modules/
+output/*.json
+output/*.csv
+!output/.gitkeep
+.DS_Store
+*.log
+.env

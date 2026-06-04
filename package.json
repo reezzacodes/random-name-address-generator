@@ -1,0 +1,17 @@
+{
+  "name": "random-name-address-generator",
+  "version": "0.1.0",
+  "description": "Modular random data generator (name, address, phone) per-country. Each country in modul/<name>/ with isolated data + generators.",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "generate": "node index.js",
+    "generate:kr": "node index.js --country korea-selatan",
+    "test": "node tests/korea-selatan.test.js"
+  },
+  "keywords": ["random", "generator", "fake-data", "korean", "address"],
+  "author": "FAS",
+  "license": "ISC",
+  "dependencies": {}
+}

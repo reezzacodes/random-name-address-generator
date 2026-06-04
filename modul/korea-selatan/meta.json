@@ -1,0 +1,13 @@
+{
+  "countryName": "South Korea",
+  "countryNameLocal": "대한민국",
+  "countryCode": "KR",
+  "countryCode3": "KOR",
+  "countryCallingCode": "+82",
+  "currency": "KRW",
+  "currencySymbol": "₩",
+  "locale": "ko-KR",
+  "timezone": "Asia/Seoul",
+  "postalCodeFormat": "5 digits (NNNNN)",
+  "addressFormat": "state > city/district > street + number"
+}

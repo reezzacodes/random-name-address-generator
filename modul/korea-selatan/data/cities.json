@@ -1,0 +1,99 @@
+{
+  "_note": "Major Korean cities with districts (gu) + province (do/si) mapping. postalPrefix = first 2 digits of 5-digit Korean postal code (introduced 2015). Each city covers a small range — pickInt within for realistic codes.",
+  "cities": [
+    {
+      "stateHangul": "서울특별시",
+      "stateEnglish": "Seoul",
+      "districts": [
+        { "hangul": "강남구",   "english": "Gangnam-gu",   "postalPrefix": "06" },
+        { "hangul": "서초구",   "english": "Seocho-gu",    "postalPrefix": "06" },
+        { "hangul": "송파구",   "english": "Songpa-gu",    "postalPrefix": "05" },
+        { "hangul": "마포구",   "english": "Mapo-gu",      "postalPrefix": "04" },
+        { "hangul": "용산구",   "english": "Yongsan-gu",   "postalPrefix": "04" },
+        { "hangul": "성동구",   "english": "Seongdong-gu", "postalPrefix": "04" },
+        { "hangul": "광진구",   "english": "Gwangjin-gu",  "postalPrefix": "05" },
+        { "hangul": "영등포구", "english": "Yeongdeungpo-gu", "postalPrefix": "07" },
+        { "hangul": "관악구",   "english": "Gwanak-gu",    "postalPrefix": "08" },
+        { "hangul": "동작구",   "english": "Dongjak-gu",   "postalPrefix": "07" },
+        { "hangul": "종로구",   "english": "Jongno-gu",    "postalPrefix": "03" },
+        { "hangul": "중구",     "english": "Jung-gu",      "postalPrefix": "04" },
+        { "hangul": "노원구",   "english": "Nowon-gu",     "postalPrefix": "01" },
+        { "hangul": "강동구",   "english": "Gangdong-gu",  "postalPrefix": "05" },
+        { "hangul": "구로구",   "english": "Guro-gu",      "postalPrefix": "08" }
+      ]
+    },
+    {
+      "stateHangul": "부산광역시",
+      "stateEnglish": "Busan",
+      "districts": [
+        { "hangul": "해운대구", "english": "Haeundae-gu",  "postalPrefix": "48" },
+        { "hangul": "수영구",   "english": "Suyeong-gu",   "postalPrefix": "48" },
+        { "hangul": "부산진구", "english": "Busanjin-gu",  "postalPrefix": "47" },
+        { "hangul": "남구",     "english": "Nam-gu",       "postalPrefix": "48" },
+        { "hangul": "사하구",   "english": "Saha-gu",      "postalPrefix": "49" },
+        { "hangul": "동래구",   "english": "Dongnae-gu",   "postalPrefix": "47" }
+      ]
+    },
+    {
+      "stateHangul": "인천광역시",
+      "stateEnglish": "Incheon",
+      "districts": [
+        { "hangul": "남동구",   "english": "Namdong-gu",   "postalPrefix": "21" },
+        { "hangul": "부평구",   "english": "Bupyeong-gu",  "postalPrefix": "21" },
+        { "hangul": "연수구",   "english": "Yeonsu-gu",    "postalPrefix": "21" },
+        { "hangul": "서구",     "english": "Seo-gu",       "postalPrefix": "22" },
+        { "hangul": "계양구",   "english": "Gyeyang-gu",   "postalPrefix": "21" }
+      ]
+    },
+    {
+      "stateHangul": "대구광역시",
+      "stateEnglish": "Daegu",
+      "districts": [
+        { "hangul": "수성구",   "english": "Suseong-gu",   "postalPrefix": "42" },
+        { "hangul": "달서구",   "english": "Dalseo-gu",    "postalPrefix": "42" },
+        { "hangul": "북구",     "english": "Buk-gu",       "postalPrefix": "41" },
+        { "hangul": "중구",     "english": "Jung-gu",      "postalPrefix": "41" }
+      ]
+    },
+    {
+      "stateHangul": "대전광역시",
+      "stateEnglish": "Daejeon",
+      "districts": [
+        { "hangul": "유성구",   "english": "Yuseong-gu",   "postalPrefix": "34" },
+        { "hangul": "서구",     "english": "Seo-gu",       "postalPrefix": "35" },
+        { "hangul": "중구",     "english": "Jung-gu",      "postalPrefix": "34" }
+      ]
+    },
+    {
+      "stateHangul": "광주광역시",
+      "stateEnglish": "Gwangju",
+      "districts": [
+        { "hangul": "북구",     "english": "Buk-gu",       "postalPrefix": "61" },
+        { "hangul": "서구",     "english": "Seo-gu",       "postalPrefix": "61" },
+        { "hangul": "광산구",   "english": "Gwangsan-gu",  "postalPrefix": "62" }
+      ]
+    },
+    {
+      "stateHangul": "울산광역시",
+      "stateEnglish": "Ulsan",
+      "districts": [
+        { "hangul": "남구",     "english": "Nam-gu",       "postalPrefix": "44" },
+        { "hangul": "중구",     "english": "Jung-gu",      "postalPrefix": "44" }
+      ]
+    },
+    {
+      "stateHangul": "경기도",
+      "stateEnglish": "Gyeonggi-do",
+      "districts": [
+        { "hangul": "수원시",   "english": "Suwon-si",     "postalPrefix": "16" },
+        { "hangul": "성남시",   "english": "Seongnam-si",  "postalPrefix": "13" },
+        { "hangul": "고양시",   "english": "Goyang-si",    "postalPrefix": "10" },
+        { "hangul": "용인시",   "english": "Yongin-si",    "postalPrefix": "16" },
+        { "hangul": "부천시",   "english": "Bucheon-si",   "postalPrefix": "14" },
+        { "hangul": "안산시",   "english": "Ansan-si",     "postalPrefix": "15" },
+        { "hangul": "안양시",   "english": "Anyang-si",    "postalPrefix": "14" },
+        { "hangul": "남양주시", "english": "Namyangju-si", "postalPrefix": "12" }
+      ]
+    }
+  ]
+}

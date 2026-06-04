@@ -1,0 +1,17 @@
+{
+  "_note": "Korean phone numbering: 010 = mobile (95%+ of personal numbers). Landline by region (02 Seoul, 051 Busan, etc). For random data gen, default mobile.",
+  "mobile": {
+    "prefix": "010",
+    "_note_middle": "Middle 4 digits — common ranges. 2xxx-9xxx legitimate; 0xxx/1xxx less common in real allocations."
+  },
+  "landline": [
+    { "region": "Seoul",   "prefix": "02"  },
+    { "region": "Busan",   "prefix": "051" },
+    { "region": "Daegu",   "prefix": "053" },
+    { "region": "Incheon", "prefix": "032" },
+    { "region": "Gwangju", "prefix": "062" },
+    { "region": "Daejeon", "prefix": "042" },
+    { "region": "Ulsan",   "prefix": "052" },
+    { "region": "Gyeonggi", "prefix": "031" }
+  ]
+}
